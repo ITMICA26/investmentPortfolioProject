@@ -1,0 +1,158 @@
+/* Reset Default Browser Spacing */
+/* this selects every element on the webpage and sets the margin and padding to 0, and changes the box-sizing to border-box, which makes it easier to manage spacing and layout. */ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Styling */
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+    /* font-family: 'Inter', sans-serif; */
+
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+
+header p {
+  color: gray;
+}
+
+/* FLEXBOX CONTAINER */
+.portfolio-container {
+  display: flex;
+
+  /* Put cards next to each other */
+  flex-direction: row;
+
+  /* Allow cards to move to next line on smaller screens */
+  flex-wrap: wrap;
+
+  /* Space between cards */
+  gap: 18px;
+
+  /* Center all cards */
+  justify-content: center;
+}
+
+/* Asset Card */
+.asset-card {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 12px;
+
+  /* FLEXBOX INSIDE CARD */
+  display: flex;
+  flex-direction: column;
+  /* gap: 15px; */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  justify-content: space-between;
+}
+/* .asset-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;  
+} */
+/* Images */
+.asset-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+.asset-name {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;  
+}
+/* Ticker Symbol */
+/* .ticker {
+  color: gray;
+  font-weight: bold;
+} */
+.ticker {
+  display: inline-block;
+  background-color: #111;
+  color: white;
+  
+  padding: 6px 14px;
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  margin-top: 8px;
+}
+/* Description */
+.description {
+  line-height: 1.0;
+}
+
+/* FLEXBOX FOR INVESTMENT INFO */
+.asset-info {
+  display: flex;
+
+  /* Push items apart */
+  justify-content: space-between;
+
+  /* Align vertically */
+  align-items: center;
+
+  font-weight: bold;
+}
+.asset-link {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+.asset-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    
+}
+/* Button */
+/* button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+} */
+
+
+.notes {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.quote-box {
+    background-color: white;
+    padding: 30px;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    /* text-align: center; */
+}
